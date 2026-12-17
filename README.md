@@ -23,10 +23,11 @@ the logo was made in Desmos because that is the vector art tool that I like the 
 see bom.csv for more info
 
 Designator | Footprint | Quantity | Value | LCSC Part # | Price
----------------------------------------------------------------
+|----------|-----------|----------|-------|-------------|-------
 C1         | 0603      | 1        | 220n  | -           | $0.0078
 D1         | 0805      | 1        | LED   | -           | $0.0148
 R1         | 0603      | 1        | 47    | -           | $0.0015
 U1         | NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm | 1 | NT3H2111W0FHKH | C710403 | $0.5497
+
 
 **Price when ordered from JLCPCB:** $18.97
